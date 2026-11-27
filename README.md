@@ -107,3 +107,5 @@ The dataset was cleaned and transformed using Python before performing explorato
 ### Project Scope
 
 This project focuses on historical demand analysis, demand variability, product segmentation and inventory planning. The insights can serve as a foundation for future demand forecasting and inventory optimisation. Predictive forecasting models are not included in the current scope of this project.
+
+## 6. Dashboard

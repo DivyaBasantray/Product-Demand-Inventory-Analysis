@@ -109,3 +109,19 @@ The dataset was cleaned and transformed using Python before performing explorato
 This project focuses on historical demand analysis, demand variability, product segmentation and inventory planning. The insights can serve as a foundation for future demand forecasting and inventory optimisation. Predictive forecasting models are not included in the current scope of this project.
 
 ## 6. Dashboard
+
+### Page 1: Executive Overview
+
+![Executive Overview](Dashboard/Executive%20Overview.png)
+
+---
+
+### Page 2: Warehouse & Product Analysis
+
+![Warehouse & Product Analysis](Dashboard/Warehouse%20%26%20Product%20Analysis.png)
+
+---
+
+### Page 3: ABC-XYZ Inventory Segmentation
+
+![ABC-XYZ Inventory Segmentation](Dashboard/ABC%20-%20XYZ%20Inventory%20Segmentation.png)

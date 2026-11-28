@@ -108,7 +108,14 @@ The dataset was cleaned and transformed using Python before performing explorato
 
 This project focuses on historical demand analysis, demand variability, product segmentation and inventory planning. The insights can serve as a foundation for future demand forecasting and inventory optimisation.
 
-## 6. Dashboard
+## 6. Dataset Download
+
+Due to their large file sizes, the datasets are hosted in the GitHub Releases section.
+
+- [Original Dataset](https://github.com/DivyaBasantray/Product-Demand-Inventory-Analysis/releases/download/v1.0.0/Historical.Product.Demand.csv)
+- [Cleaned Dataset](https://github.com/DivyaBasantray/Product-Demand-Inventory-Analysis/releases/download/v1.0.0/Cleaned_Product_Demand.csv)
+
+## 7. Dashboard
 
 ### Page 1: Executive Overview
 

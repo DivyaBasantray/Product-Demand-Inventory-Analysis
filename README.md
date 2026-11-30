@@ -2,9 +2,9 @@
 
 ## 1. Project Objective
 
-The objective of this project is to analyse historical product demand across different warehouses, product categories and time periods to understand demand patterns, product performance and inventory requirements.
+- The objective of this project is to analyse historical product demand across different warehouses, product categories and time periods to understand demand patterns, product performance and inventory requirements.
 
-The project also uses ABC-XYZ analysis to classify products based on their demand contribution and demand variability. This helps businesses improve inventory planning, prioritise important products, manage stock levels and make better supply chain decisions.
+- The project also uses ABC-XYZ analysis to classify products based on their demand contribution and demand variability. This helps businesses improve inventory planning, prioritise important products, manage stock levels and make better supply chain decisions.
 
 ## 2. Key Insights
 
@@ -37,15 +37,15 @@ The project also uses ABC-XYZ analysis to classify products based on their deman
 
 ### Business Problem
 
-Managing thousands of products across multiple warehouses can make inventory planning difficult. While some products have consistently high demand, others have low or unpredictable demand.
+- Managing thousands of products across multiple warehouses can make inventory planning difficult. While some products have consistently high demand, others have low or unpredictable demand.
 
-Without a proper understanding of these demand patterns, businesses may face stock shortages, excess inventory, unnecessary storage costs and inefficient distribution of resources across warehouses.
+- Without a proper understanding of these demand patterns, businesses may face stock shortages, excess inventory, unnecessary storage costs and inefficient distribution of resources across warehouses.
 
 ### Goal of the Dashboard
 
-The goal of the dashboard is to help businesses understand historical demand patterns, identify important products and warehouses, monitor demand variability and improve inventory planning.
+- The goal of the dashboard is to help businesses understand historical demand patterns, identify important products and warehouses, monitor demand variability and improve inventory planning.
 
-It presents complex data in a simple and interactive format, making it easier for business users to understand the results and make informed decisions.
+- It presents complex data in a simple and interactive format, making it easier for business users to understand the results and make informed decisions.
 
 ### Dashboard Features
 
@@ -102,11 +102,11 @@ The dataset used in this project is the **Historical Product Demand** dataset, a
 | Date | Date on which the demand was recorded |
 | Order_Demand | Quantity of product demand recorded |
 
-The dataset was cleaned and transformed using Python before performing exploratory data analysis, SQL analysis, ABC-XYZ segmentation and Power BI dashboard development.
+- The dataset was cleaned and transformed using Python before performing exploratory data analysis, SQL analysis, ABC-XYZ segmentation and Power BI dashboard development.
 
 ### Project Scope
 
-This project focuses on historical demand analysis, demand variability, product segmentation and inventory planning. The insights can serve as a foundation for future demand forecasting and inventory optimisation.
+- This project focuses on historical demand analysis, demand variability, product segmentation and inventory planning. The insights can serve as a foundation for future demand forecasting and inventory optimisation.
 
 ## 6. Dataset Download
 

@@ -76,7 +76,7 @@
 
 ## 5. Dataset
 
-The dataset used in this project is the **Historical Product Demand** dataset, available on Kaggle. It contains historical product demand records from a manufacturing company across multiple warehouses and product categories.
+- The dataset used in this project is the **Historical Product Demand** dataset, available on Kaggle. It contains historical product demand records from a manufacturing company across multiple warehouses and product categories.
 
 **Dataset Source:** [Product Demand Forecasting - Kaggle](https://www.kaggle.com/datasets/felixzhao/productdemandforecasting)
 
